@@ -186,8 +186,9 @@ exports.makePayment = async (req, res) => {
       //purchased using card
       payment_method_types: ["card"],
 
-      success_url: 'http://localhost:5173/payment-success',
-      cancel_url: 'http://localhost:5173/payment-error',
+      success_url: 'https://genuine-sunflower-f94771.netlify.app/payment-success',
+cancel_url: 'https://genuine-sunflower-f94771.netlify.app/payment-error',
+
       
       //details of purchased product
       line_items,
